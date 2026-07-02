@@ -5,6 +5,7 @@ import { ConfigService } from '@nestjs/config';
 import {ConfigModule} from '@nestjs/config';
 import { MongooseModule } from '@nestjs/mongoose';
 import { AuthModule } from './auth/auth.module';
+import { ActivityModule } from './activity/activity.module';
 
 
 
@@ -26,7 +27,7 @@ import { AuthModule } from './auth/auth.module';
       },
     }),
     AuthModule,
-   
+    ActivityModule,
   ],
   controllers: [AppController],
   providers: [AppService],

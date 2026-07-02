@@ -1,4 +1,4 @@
-export const enum Category {
+export  enum Category {
      Learning='Learning',
      Development= 'Development',
       Social='Social',
